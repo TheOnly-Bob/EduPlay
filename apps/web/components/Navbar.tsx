@@ -29,6 +29,10 @@ export default function Navbar() {
     }
   };
 
+  // Classroom course pages belong to the "Matières" section of the app.
+  const isSubjectsSection =
+    pathname.startsWith("/subjects") || pathname.startsWith("/classroom");
+
   return (
     <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
@@ -57,7 +61,7 @@ export default function Navbar() {
           <Link
             href="/subjects"
             className={`hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-base font-semibold transition-colors ${
-              pathname.startsWith("/subjects")
+              isSubjectsSection
                 ? "bg-indigo-50 text-primary"
                 : "text-muted hover:text-text hover:bg-slate-100"
             }`}
