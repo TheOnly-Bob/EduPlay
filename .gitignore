@@ -1,15 +1,18 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Environment files (never commit OAuth secrets)
 .env
-node_modules/
-.next/
-out/
-build/
-dist/
+.env.local
+.env*.local
+
+# OS / logs / build metadata
 .DS_Store
 *.log
-node_modules/
-.next/
-out/
-build/
-dist/
-.DS_Store
-*.log
+*.tsbuildinfo
